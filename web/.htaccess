@@ -1,1 +1,9 @@
 ErrorDocument 404 /404.html
+Redirect 301 /llamar-112.html https://lifesosupport.es/
+Redirect 301 /videos.html https://lifesosupport.es/
+AddType application/manifest+json .webmanifest
+<IfModule mod_headers.c>
+<FilesMatch "^(sw\.js|app\.webmanifest|.*\.html)$">
+Header set Cache-Control "no-cache"
+</FilesMatch>
+</IfModule>
